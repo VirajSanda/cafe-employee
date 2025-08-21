@@ -1,69 +1,59 @@
 # React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Prerequisites and Environment Setup
 
-Currently, two official plugins are available:
+Before starting the project, ensure the following prerequisites are met:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Prerequisites
 
-## Expanding the ESLint configuration
+1. **Node.js**:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Install [Node.js](https://nodejs.org/) (version 16 or higher is recommended).
+- Verify installation by running:
+  ```bash
+  node -v
+  ```
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+2. **npm**:
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- npm is bundled with Node.js. Verify installation by running:
+  ```bash
+  npm -v
+  ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3. **Code Editor**:
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- Use a code editor like [Visual Studio Code](https://code.visualstudio.com/) for a better development experience.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+4. **Git**:
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Install [Git](https://git-scm.com/) for version control.
+
+### Environment Setup
+
+1. **Clone the Repository**:
+
+- Clone the project repository using Git:
+  ```bash
+  git clone <repository-url>
+  ```
+
+2. **Navigate to the Project Directory**:
+
+- Change to the project directory:
+  ```bash
+  cd cafe-employee
+  ```
+
+3. **Install Dependencies**:
+
+- Install the required dependencies:
+  ```bash
+  npm install
+  ```
+
+4. **Environment Variables**:
+
+- If the project requires environment variables, create a `.env` file in the root directory and add the necessary variables. Refer to the `.env.example` file if available.
+
+Once the setup is complete, you can proceed with starting and running the project.
