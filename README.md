@@ -35,7 +35,7 @@ Before starting the project, ensure the following prerequisites are met:
 
 - Clone the project repository using Git:
   ```bash
-  git clone <repository-url>
+  git clone `https://github.com/VirajSanda/cafe-employee.git`
   ```
 
 2. **Navigate to the Project Directory**:
