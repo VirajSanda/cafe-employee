@@ -136,7 +136,6 @@ const CafeList: React.FC = () => {
       filter: true,
       width: 500,
     },
-    { headerName: "Employees", field: "employees", filter: true },
     { headerName: "Location", field: "location", filter: true },
     {
       headerName: "Actions",
